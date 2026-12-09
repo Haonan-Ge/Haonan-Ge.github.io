@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+  <!-- Head -->
+  <head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <!-- Homepage motion (_includes/home_motion.liquid) marks the page before it paints, so content
+     can start hidden and rise in. If the motion script never runs, everything is shown. -->
+<script>
+  (function () {
+    var root = document.documentElement;
+    if (!("IntersectionObserver" in window)) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    root.classList.add("motion");
+    setTimeout(function () {
+      if (!window.__homeMotion) root.classList.remove("motion");
+    }, 3000);
+  })();
+</script>
+
+<!-- Metadata, OpenGraph and Schema.org -->
+
+
+
+
+<!-- Standard metadata -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>
+  
+  
+    
+      Announcement_11 | Haonan Ge
+    
+  
+</title>
+<meta name="author" content="Haonan Ge">
+<meta name="description" content="Haonan Ge (葛浩南) is a Computer Science Ph.D. student at the University of California, Santa Barbara (UCSB), working on multimodal large language models, video understanding, multimodal reasoning, and agentic AI.">
+
+  <meta name="keywords" content="Haonan Ge, 葛浩南, UCSB, UC Santa Barbara, multimodal large language models, video understanding, multimodal reasoning, agentic AI">
+
+
+
+
+
+
+  <!-- OpenGraph -->
+  <meta property="og:site_name" content="Haonan Ge">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Haonan Ge | Announcement_11">
+  <meta property="og:url" content="https://haonan-ge.github.io/news/announcement_11/">
+  <meta property="og:description" content="Haonan Ge (葛浩南) is a Computer Science Ph.D. student at the University of California, Santa Barbara (UCSB), working on multimodal large language models, video understanding, multimodal reasoning, and agentic AI.">
+  
+  <meta property="og:locale" content="en">
+
+  <!-- Twitter card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Announcement_11">
+  <meta name="twitter:description" content="Haonan Ge (葛浩南) is a Computer Science Ph.D. student at the University of California, Santa Barbara (UCSB), working on multimodal large language models, video understanding, multimodal reasoning, and agentic AI.">
+  
+  
+
+
+
+  <!-- Schema.org -->
+  
+  
+  
+
+  <script type="application/ld+json">
+    {
+        "author":
+        {
+            "@type": "Person",
+            "name": "Haonan Ge"
+        },
+        "url": "https://haonan-ge.github.io/news/announcement_11/",
+        "@type": "WebSite",
+        "description": "Haonan Ge (葛浩南) is a Computer Science Ph.D. student at the University of California, Santa Barbara (UCSB), working on multimodal large language models, video understanding, multimodal reasoning, and agentic AI.",
+        "headline": "Announcement_11",
+        
+        "sameAs": ["https://github.com/Haonan-Ge","https://www.linkedin.com/in/haonan-ge-758685343","https://scholar.google.com/citations?user=57W_dVcAAAAJ"],
+        
+        "name": "Haonan Ge",
+        "@context": "https://schema.org"
+    }
+  </script>
+
+
+
+<!-- Bootstrap & MDB -->
+<link rel="stylesheet" href="/assets/css/bootstrap.min.css?a4b3f509e79c54a512b890d73235ef04">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/css/mdb.min.css" integrity="sha256-jpjYvU3G3N6nrrBwXJoVEYI/0zw8htfFnhT9ljN3JJw=" crossorigin="anonymous">
+
+
+
+<!-- Fonts & Icons -->
+<link defer rel="stylesheet" href="/assets/css/academicons.min.css?f0b7046b84e425c55f3463ac249818f5">
+<link defer rel="stylesheet" href="/assets/css/scholar-icons.css?62b2ac103a88034e6882a5be5f3e2772">
+<link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,600&amp;display=swap">
+
+<!-- Code Syntax Highlighting -->
+<link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light">
+
+
+
+<!-- Styles -->
+
+
+
+
+  <link rel="shortcut icon" href="/assets/img/icon.jpg?c7dc9e2135a6da41b267e5fcf682f42b">
+
+<link rel="stylesheet" href="/assets/css/main.css?08f71b6b26e2f9b60febbd86f19c0a93">
+<link rel="canonical" href="https://haonan-ge.github.io/news/announcement_11/">
+
+
+  <!-- Dark Mode -->
+  <script src="/assets/js/theme.js?a81d82887dd692e91686b43de4542f18"></script>
+  <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark">
+  <script>
+    initTheme();
+  </script>
+
+
+
+
+
+
+
+
+
+
+  </head>
+
+  <!-- Body -->
+  <body class="fixed-top-nav sticky-bottom-footer ">
+    <!-- Header -->
+    <header>
+  <!-- Nav Bar -->
+  <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation">
+    <div class="container">
+      
+        <a class="navbar-brand title font-weight-lighter" href="/">
+          
+            
+              <span class="font-weight-bold">Haonan</span>
+            
+            
+            Ge
+          
+        </a>
+      
+      <!-- Navbar Toggle -->
+      <button class="navbar-toggler collapsed ml-auto" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar top-bar"></span>
+        <span class="icon-bar middle-bar"></span>
+        <span class="icon-bar bottom-bar"></span>
+      </button>
+
+      <div class="collapse navbar-collapse text-right" id="navbarNav">
+        <ul class="navbar-nav ml-auto flex-nowrap">
+          
+
+          <!-- About -->
+          <li class="nav-item ">
+            <a class="nav-link" href="/">About
+              
+            </a>
+          </li>
+
+          <!-- Other pages -->
+          
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+              
+                
+                <li class="nav-item ">
+                  <a class="nav-link" href="/publications/">Publications
+                    
+                  </a>
+                </li>
+              
+            
+          
+            
+          
+            
+          
+            
+              
+                
+                <li class="nav-item ">
+                  <a class="nav-link" href="/cv/">CV
+                    
+                  </a>
+                </li>
+              
+            
+          
+            
+          
+            
+          
+            
+          
+          
+            <!-- Search -->
+            <li class="nav-item">
+              <button id="search-toggle" title="Search" onclick="openSearchModal()">
+                <span class="nav-link">ctrl k <i class="ti ti-search"></i></span>
+              </button>
+            </li>
+          
+          
+            <!-- Toogle theme mode -->
+            <li class="toggle-container">
+              <button id="light-toggle" title="Change theme">
+                <i class="ti ti-sun-moon" id="light-toggle-system"></i>
+                <i class="ti ti-moon-filled" id="light-toggle-dark"></i>
+                <i class="ti ti-sun-filled" id="light-toggle-light"></i>
+              </button>
+            </li>
+          
+        </ul>
+      </div>
+    </div>
+  </nav>
+  
+    <!-- Scrolling Progress Bar -->
+    <progress id="progress" value="0">
+      <div class="progress-container">
+        <span class="progress-bar"></span>
+      </div>
+    </progress>
+  
+</header>
+
+
+    <!-- UCSB scenery behind the page, under a translucent paper layer -->
+    <div class="scenic-bg" aria-hidden="true"></div>
+
+    <!-- Content -->
+    <div class="container mt-5" role="main">
+      
+        
+
+
+
+
+
+
+<div class="post">
+  <header class="post-header">
+    <h1 class="post-title">Announcement_11</h1>
+    <p class="post-meta">
+      Created on December 08, 2026
+      
+      
+      
+    </p>
+    <p class="post-tags">
+      
+        <i class="fa-solid fa-calendar fa-sm"></i> 2026
+      
+      
+
+      
+    </p>
+  </header>
+
+  <article class="post-content">
+    
+    <div id="markdown-content">
+      <p>Our tech report with NVIDIA, <a href="https://arxiv.org/abs/2612.13193" rel="external nofollow noopener" target="_blank">Robota-RSI</a>, is out! Check out the <a href="https://robota-ai.github.io/robota-rsi/" rel="external nofollow noopener" target="_blank">project page</a> and the <a href="https://robota-ai.github.io/robota-rsi/blog.html" rel="external nofollow noopener" target="_blank">blog post</a> I wrote. <img class="emoji" title=":robot:" alt=":robot:" src="https://github.githubassets.com/images/icons/emoji/unicode/1f916.png" height="20" width="20"></p>
+
+    </div>
+  </article>
+
+  
+
+  
+
+  
+    
+  
+
+  
+  
+</div>
+
+      
+    </div>
+
+    <!-- Footer -->
+    
+
+
+  <footer class="sticky-bottom mt-5" role="contentinfo">
+    
+
+    <div class="container">
+      
+  © Copyright 2026
+  Haonan
+  
+  Ge. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>.
+
+  
+  
+
+    </div>
+  </footer>
+
+
+
+    <!-- JavaScripts -->
+    <!-- jQuery -->
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+
+<!-- Bootsrap & MDB scripts -->
+<script src="/assets/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/js/mdb.min.js" integrity="sha256-NdbiivsvWt7VYCt6hYNT3h/th9vSTL4EDWeGs5SN3DA=" crossorigin="anonymous"></script>
+
+
+  <!-- Masonry & imagesLoaded -->
+  <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script>
+  <script defer src="/assets/js/masonry.js?a0db7e5d5c70cc3252b3138b0c91dcaf" type="text/javascript"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Medium Zoom JS -->
+  <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script>
+  <script defer src="/assets/js/zoom.js?85ddb88934d28b74e78031fd54cf8308"></script>
+
+
+
+
+
+
+<!-- Load Common JS -->
+<script src="/assets/js/no_defer.js?2781658a0a2b13ed609542042a859126"></script>
+<script defer src="/assets/js/common.js?e0514a05c5c95ac1a93a8dfd5249b92e"></script>
+<script defer src="/assets/js/copy_code.js?c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script>
+
+<!-- Jupyter Open External Links New Tab -->
+<script defer src="/assets/js/jupyter_new_tab.js?d9f17b6adc2311cbabd747f4538bb15f"></script>
+
+<!-- Badges -->
+
+  <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+
+
+  <script async src="https://badge.dimensions.ai/badge.js"></script>
+
+
+
+  <!-- MathJax -->
+  <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script>
+  
+    <script src="/assets/js/mathjax-setup.js?a5bb4e6a542c546dd929b24b8b236dfd"></script>
+    <script defer src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6" crossorigin="anonymous"></script>
+  
+
+
+
+
+
+
+
+
+
+  <!-- Scrolling Progress Bar -->
+  <script defer src="/assets/js/progress-bar.js?2f30e0e6801ea8f5036fa66e1ab0a71a" type="text/javascript"></script>
+
+
+
+
+
+
+
+  <!-- Back to Top -->
+  <script src="/assets/js/vanilla-back-to-top.min.js?f40d453793ff4f64e238e420181a1d17"></script>
+  <script>
+    addBackToTop();
+  </script>
+
+
+
+  <!-- Search -->
+  <script type="module" src="/assets/js/search/ninja-keys.min.js?a3446f084dcaecc5f75aa1757d087dcf"></script>
+  <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys>
+  <script src="/assets/js/search-setup.js?6c304f7b1992d4b60f7a07956e52f04a"></script>
+  <script src="/assets/js/search-data.js"></script>
+  <script src="/assets/js/shortcut-key.js?6f508d74becd347268a7f822bca7309d"></script>
+
+
+
+
+    <script>
+  // Liquid glass behaviour (styles live at the end of _sass/_layout.scss)
+  (function () {
+    const root = document.documentElement;
+
+    // 1. The light on the glass sits above the top-left of the window, which the stylesheet
+    //    already describes, so moving the mouse restyles nothing. While the page scrolls,
+    //    .lg-scrolling switches hover effects off, so cards passing under a resting pointer
+    //    do not light up or lift.
+    let scrolling = false;
+    let scrollTimer = 0;
+    window.addEventListener(
+      "scroll",
+      () => {
+        if (!scrolling) {
+          scrolling = true;
+          root.classList.add("lg-scrolling");
+        }
+        clearTimeout(scrollTimer);
+        scrollTimer = setTimeout(() => {
+          scrolling = false;
+          root.classList.remove("lg-scrolling");
+        }, 150);
+      },
+      { passive: true }
+    );
+
+    // On phones that report orientation, tilting the device swings the light for the whole
+    // page, in 10-degree steps so small hand movements do not repaint anything.
+    let tiltKey = "";
+    window.addEventListener(
+      "deviceorientation",
+      (e) => {
+        if (scrolling || e.gamma == null || e.beta == null) return;
+        const gx = Math.max(-1, Math.min(1, e.gamma / 45));
+        const gy = Math.max(-1, Math.min(1, (e.beta - 45) / 45));
+        const raw = (Math.atan2(0.5 - gx * 0.8, -0.87 + gy * 0.6) * 180) / Math.PI;
+        const angle = Math.round(raw / 10) * 10;
+        if (String(angle) === tiltKey) return;
+        tiltKey = String(angle);
+        const t = (angle * Math.PI) / 180;
+        const lx = -Math.sin(t);
+        const ly = Math.cos(t);
+        const k = Math.max(Math.abs(lx), Math.abs(ly));
+        root.style.setProperty("--lg-a", `${angle}deg`);
+        root.style.setProperty("--lg-lx", lx.toFixed(2));
+        root.style.setProperty("--lg-ly", ly.toFixed(2));
+        root.style.setProperty("--lg-sx", `${Math.round(50 + (50 * lx) / k)}%`);
+        root.style.setProperty("--lg-sy", `${Math.round(50 + (50 * ly) / k)}%`);
+      },
+      { passive: true }
+    );
+
+    // 2. A glass bead glides between navigation items, resting on the current page.
+    function setUpBead() {
+      const nav = document.querySelector(".navbar .navbar-nav");
+      if (!nav || !window.matchMedia("(min-width: 576px)").matches) return;
+      const items = Array.from(nav.children).filter((li) => li.querySelector(".nav-link, button"));
+      const home = nav.querySelector(".nav-item.active");
+      const bead = document.createElement("li");
+      bead.className = "lg-nav-bead";
+      bead.setAttribute("aria-hidden", "true");
+      nav.prepend(bead);
+      nav.classList.add("lg-has-bead");
+
+      function moveTo(li) {
+        if (!li) {
+          bead.style.opacity = "0";
+          return;
+        }
+        const n = nav.getBoundingClientRect();
+        const r = li.getBoundingClientRect();
+        bead.style.opacity = "1";
+        bead.style.width = `${r.width}px`;
+        bead.style.transform = `translateX(${r.left - n.left}px)`;
+      }
+
+      items.forEach((li) => {
+        li.addEventListener("pointerenter", () => moveTo(li));
+        li.addEventListener("focusin", () => moveTo(li));
+      });
+      nav.addEventListener("pointerleave", () => moveTo(home));
+      nav.addEventListener("focusout", () => moveTo(home));
+      window.addEventListener("resize", () => moveTo(home));
+      document.fonts && document.fonts.ready.then(() => moveTo(home));
+      moveTo(home);
+    }
+
+    // 3. In Chromium, the small floating controls bend the photo behind their edges like a
+    //    lens, through an SVG displacement filter. Other browsers keep the plain blur.
+    function setUpLens() {
+      if (!navigator.userAgentData) return;
+      if (!CSS.supports("backdrop-filter", "url(#lg)")) return;
+      if (window.matchMedia("(prefers-reduced-transparency: reduce)").matches) return;
+
+      const NS = "http://www.w3.org/2000/svg";
+      const holder = document.createElementNS(NS, "svg");
+      holder.setAttribute("aria-hidden", "true");
+      holder.setAttribute("width", "0");
+      holder.setAttribute("height", "0");
+      holder.style.cssText = "position:absolute;width:0;height:0;overflow:hidden;pointer-events:none";
+      document.body.appendChild(holder);
+
+      // A ramp that is neutral (0.5) in the middle and pushes inward near both edges.
+      function ramp(channel, vertical, w, h, edge) {
+        const len = vertical ? h : w;
+        const f = Math.min(edge / len, 0.5) * 100;
+        const c = (v) => {
+          const x = Math.round(v * 255);
+          return channel === "r" ? `rgb(${x},0,0)` : `rgb(0,${x},0)`;
+        };
+        const stops = [
+          [0, 1],
+          [f * 0.3, 0.78],
+          [f, 0.5],
+          [100 - f, 0.5],
+          [100 - f * 0.3, 0.22],
+          [100, 0],
+        ]
+          .map(([o, v]) => `<stop offset="${o}%" stop-color="${c(v)}"/>`)
+          .join("");
+        const dir = vertical ? 'x2="0" y2="1"' : 'x2="1" y2="0"';
+        const svg =
+          `<svg xmlns="${NS}" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none">` +
+          `<linearGradient id="g" x1="0" y1="0" ${dir}>${stops}</linearGradient>` +
+          `<rect width="${w}" height="${h}" fill="url(#g)"/></svg>`;
+        return "data:image/svg+xml," + encodeURIComponent(svg);
+      }
+
+      const targets = [
+        { sel: ".navbar .navbar-nav", edge: 16, blur: 2.5, strength: 0.9 },
+        { sel: ".navbar .navbar-brand", edge: 14, blur: 2.5, strength: 0.9 },
+        { sel: ".page-toc", edge: 18, blur: 7, strength: 0.8 },
+        { sel: "#back-to-top", edge: 12, blur: 3, strength: 0.8 },
+      ];
+
+      let n = 0;
+      targets.forEach((t) => {
+        const el = document.querySelector(t.sel);
+        if (!el) return;
+        const id = `lg-lens-${n++}`;
+        const filter = document.createElementNS(NS, "filter");
+        filter.id = id;
+        filter.setAttribute("filterUnits", "userSpaceOnUse");
+        filter.setAttribute("color-interpolation-filters", "sRGB");
+        holder.appendChild(filter);
+
+        function build() {
+          const w = Math.round(el.offsetWidth);
+          const h = Math.round(el.offsetHeight);
+          if (!w || !h) return;
+          const edge = Math.min(t.edge, w / 2, h / 2);
+          filter.setAttribute("x", "0");
+          filter.setAttribute("y", "0");
+          filter.setAttribute("width", w);
+          filter.setAttribute("height", h);
+          filter.innerHTML =
+            `<feImage href="${ramp("r", false, w, h, edge)}" x="0" y="0" width="${w}" height="${h}" preserveAspectRatio="none" result="h"/>` +
+            `<feImage href="${ramp("g", true, w, h, edge)}" x="0" y="0" width="${w}" height="${h}" preserveAspectRatio="none" result="v"/>` +
+            `<feComposite in="h" in2="v" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="map"/>` +
+            `<feDisplacementMap in="SourceGraphic" in2="map" scale="${(edge * 2 * t.strength).toFixed(1)}" xChannelSelector="R" yChannelSelector="G" result="bent"/>` +
+            `<feGaussianBlur in="bent" stdDeviation="${t.blur}"/>`;
+          const value = `url(#${id}) saturate(180%) brightness(1.06)`;
+          el.style.backdropFilter = value;
+          el.style.webkitBackdropFilter = value;
+        }
+
+        build();
+        if (window.ResizeObserver) new ResizeObserver(build).observe(el);
+      });
+    }
+
+    function start() {
+      setUpBead();
+      setUpLens();
+    }
+    // The back-to-top button is added by another script, so wait for the page to finish loading.
+    if (document.readyState === "complete") start();
+    else window.addEventListener("load", start);
+  })();
+</script>
+
+    
+  </body>
+</html>
