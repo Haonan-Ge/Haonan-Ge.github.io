@@ -30,11 +30,9 @@ latest_posts:
     Engineering from <a href="https://www.seu.edu.cn/english/">Southeast University</a><img class="inst-logo" src="/assets/img/seu.png" alt="">.
   </p>
   <p>
-    Before joining UCSB, I was a Research Intern with <a href="https://www.ucmerced.edu/">UC Merced</a><img class="inst-logo" src="/assets/img/ucm.png" alt=""> and
-    <a href="https://www.uq.edu.au/">The University of Queensland</a><img class="inst-logo" src="/assets/img/uq.png" alt="">, advised by
-    <a href="https://vanoracai.github.io/">Prof. Yujun Cai</a> (UQ) and <a href="https://wangywust.github.io/">Prof. Yiwei Wang</a>
-    (UC Merced), and I continue to collaborate with them as well as
-    <a href="https://web.cs.ucla.edu/~kwchang/">Prof. Kai-Wei Chang</a> (UCLA)<img class="inst-logo" src="/assets/img/ucla.png" alt=""> and
+    I also collaborate with <a href="https://vanoracai.github.io/">Prof. Yujun Cai</a> (UQ)<img class="inst-logo" src="/assets/img/uq.png" alt="">,
+    <a href="https://wangywust.github.io/">Prof. Yiwei Wang</a> (UC Merced)<img class="inst-logo" src="/assets/img/ucm.png" alt="">,
+    <a href="https://web.cs.ucla.edu/~kwchang/">Prof. Kai-Wei Chang</a> (UCLA)<img class="inst-logo" src="/assets/img/ucla.png" alt="">, and
     <a href="https://faculty.ucmerced.edu/mhyang/">Prof. Ming-Hsuan Yang</a> (UC Merced)<img class="inst-logo" src="/assets/img/ucm.png" alt="">.
   </p>
   <p class="home-links">
