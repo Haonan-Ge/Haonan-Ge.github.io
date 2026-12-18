@@ -770,6 +770,12 @@ footer.sticky-bottom {
         }
       }
 
+      video.preview {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+
       .preview {
         border: 1px solid var(--global-divider-color);
         box-shadow: none !important;

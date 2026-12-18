@@ -30,7 +30,26 @@
         {% endif %}
       {% endif %}
       {% if entry.preview %}
-        {% if entry.preview contains '://' %}
+        {% assign preview_ext = entry.preview | split: '.' | last | downcase %}
+        {% if preview_ext == 'mp4' %}
+          {%- comment -%} Demo video preview: autoplays muted and loops; poster is the same name with .jpg. {%- endcomment -%}
+          {% assign video_path = entry.preview | prepend: '/assets/video/publication_preview/' | relative_url %}
+          {% assign poster_path = video_path | replace: '.mp4', '.jpg' %}
+          <figure>
+            <video
+              class="preview z-depth-1 rounded"
+              src="{{ video_path }}"
+              poster="{{ poster_path }}"
+              width="100%"
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="metadata"
+              aria-label="{{ entry.title | escape }} demo video"
+            ></video>
+          </figure>
+        {% elsif entry.preview contains '://' %}
           {%- comment -%} Same box as the local previews below (figure.liquid). {%- endcomment -%}
           <figure>
             <img
