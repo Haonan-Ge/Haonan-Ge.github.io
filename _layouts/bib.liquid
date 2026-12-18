@@ -69,8 +69,13 @@
       {% assign author_array_size = entry.author_array | size %}
 
       {% assign author_array_limit = author_array_size %}
-      {% if site.max_author_limit and author_array_size > site.max_author_limit %}
-        {% assign author_array_limit = site.max_author_limit %}
+      {%- comment -%} A bib entry can set its own max_author_limit to override the site-wide one. {%- endcomment -%}
+      {% assign max_author_limit = site.max_author_limit %}
+      {% if entry.max_author_limit %}
+        {% assign max_author_limit = entry.max_author_limit | plus: 0 %}
+      {% endif %}
+      {% if max_author_limit and author_array_size > max_author_limit %}
+        {% assign author_array_limit = max_author_limit %}
         {%- comment -%} Never fold the site owner into "N more authors". {%- endcomment -%}
         {%- for author in entry.author_array -%}
           {%- assign author_last_name = author.last | regex_replace: '[*∗†‡§¶‖&^]', '' -%}
